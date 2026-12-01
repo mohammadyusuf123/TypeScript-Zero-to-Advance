@@ -20,7 +20,7 @@ let name: string = "Tapas";
 let age: number = 30;
 let isLoggedIn: boolean = true;
 
-// string
+// string type
 let firstName: string = "Tapas";
 let message: string = 'Hello';
 let greeting: string = `Welcome!`;
@@ -28,7 +28,7 @@ let greeting: string = `Welcome!`;
 firstName.toUpperCase()
 
 
-// number
+// number type
 
 let count: number = 10;
 let price: number = 999.99;
