@@ -119,3 +119,71 @@ function getArea(shape: Shape) {
             return _exhaustiveCheck;
     }
 }
+
+
+type cashPayment={
+    type:"cash";
+    amount:number;
+}
+
+type cardPayment={
+    type:"card";
+    cardNumber:string;
+    amount:number;
+}
+
+type payment=cashPayment|cardPayment;
+
+function processPayment(payment:payment){
+    switch(payment.type){
+        case "cash":
+            console.log(`Processing cash payment of ${payment.amount}`);
+            break;
+        case "card":
+            console.log(`Processing card payment of ${payment.amount} with card number ${payment.cardNumber}`);
+            break;
+        default:
+            const _exhaustiveCheck: never = payment;
+            return _exhaustiveCheck;
+    }
+}
+
+type orderStatus = "pending" | "shipped" | "delivered";
+
+function updateOrderStatus(status: orderStatus) {
+    switch (status) {
+        case "pending":
+            console.log("Order is pending.");
+            break;
+        case "shipped":
+            console.log("Order has been shipped.");
+            break;
+        case "delivered":
+            console.log("Order has been delivered.");
+            break;
+        default:
+            const _exhaustiveCheck: never = status;
+            return _exhaustiveCheck;
+    }
+}
+
+//shopping cart state
+
+const cartState: "empty" | "active" | "completed" = "active";
+
+function handleCartState(state: typeof cartState) {
+    switch (state) {
+        case "empty":
+            console.log("Cart is empty.");
+            break;
+        case "active":
+            console.log("Cart is active.");
+            break;
+        case "completed":
+            console.log("Cart has been completed.");
+            break;
+        default:
+            const _exhaustiveCheck: never = state;
+            return _exhaustiveCheck;
+    }
+}
