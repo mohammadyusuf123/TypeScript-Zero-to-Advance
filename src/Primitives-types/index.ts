@@ -187,3 +187,15 @@ function handleCartState(state: typeof cartState) {
             return _exhaustiveCheck;
     }
 }
+
+interface User {
+    name: string;
+    age: number;
+    isAdmin: boolean;
+}
+
+function printUserInfo(user: User) {
+    console.log(`Name: ${user.name}`);
+    console.log(`Age: ${user.age}`);
+    console.log(`Is Admin: ${user.isAdmin}`);
+}
