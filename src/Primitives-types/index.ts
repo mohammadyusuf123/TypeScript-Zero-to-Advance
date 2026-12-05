@@ -199,3 +199,12 @@ function printUserInfo(user: User) {
     console.log(`Age: ${user.age}`);
     console.log(`Is Admin: ${user.isAdmin}`);
 }
+
+// Example usage
+const oldUser: User = {
+    name: "Alice",
+    age: 30,
+    isAdmin: true,
+};
+
+printUserInfo(oldUser);
